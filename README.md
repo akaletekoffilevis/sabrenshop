@@ -156,3 +156,6 @@ Le rôle Admin s'obtient :
 Le lien « Admin » n'apparaît dans le header que pour les comptes ADMIN. Le compte admin
 peut modifier son email/mot de passe via **Admin → Mon compte**, et gérer tous les comptes
 via **Admin → Comptes**.
+## Licence
+
+DistribuÃ© sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
